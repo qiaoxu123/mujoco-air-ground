@@ -1,0 +1,130 @@
+<mujoco model="Aerial scout">
+  <option timestep=".01" gravity="0 0 0" integrator="implicitfast" />
+  <visual>
+    <global offwidth="1280" offheight="960" />
+    <quality shadowsize="2048" offsamples="2" />
+    <headlight ambient=".48 .48 .52" diffuse=".42 .42 .42" specular=".1 .1 .1" />
+  </visual>
+  <asset>
+    <texture type="skybox" builtin="gradient" rgb1=".18 .36 .57" rgb2=".76 .87 .96" width="512" height="3072" />
+    <texture name="grid" type="2d" builtin="checker" rgb1=".21 .27 .33" rgb2=".22 .28 .34" mark="edge" markrgb=".32 .38 .44" width="256" height="256" />
+    <material name="road" texture="grid" texuniform="true" texrepeat="1 1" />
+  </asset>
+  <worldbody>
+    <light type="directional" pos="-4 4 12" dir=".4 .2 -1" diffuse=".56 .55 .51" />
+    <camera name="map" pos="0 8 23" fovy="42" />
+    <camera name="overview" pos="9 -11 17" xyaxes=".904 .428 0 -.26 .55 .8" fovy="43" />
+    <geom name="ground" type="plane" size="0 0 .1" material="road" contype="0" conaffinity="0" />
+    <geom type="box" pos="-4.5 8 0.23" size="0.1 8 0.23" rgba=".055 .09 .14 1" group="2" contype="1" conaffinity="1" mass="0" />
+    <geom type="box" pos="-4.5 8 0.47" size="0.095 8 0.015" rgba=".86 .92 .96 1" group="0" contype="0" conaffinity="0" mass="0" />
+    <geom type="box" pos="4.5 8 0.23" size="0.1 8 0.23" rgba=".055 .09 .14 1" group="2" contype="1" conaffinity="1" mass="0" />
+    <geom type="box" pos="4.5 8 0.47" size="0.095 8 0.015" rgba=".86 .92 .96 1" group="0" contype="0" conaffinity="0" mass="0" />
+    <geom type="box" pos="-1.5 8.5 0.72" size="0.32 3.5 0.72" rgba=".52 .63 .72 1" group="2" contype="1" conaffinity="1" mass="0" />
+    <geom type="box" pos="-1.5 8.5 1.45" size="0.22 3.43 0.02" rgba=".055 .09 .14 1" group="0" contype="0" conaffinity="0" mass="0" />
+    <geom type="box" pos="-1.5 5.15 1.49" size="0.22 0.1 0.025" rgba="1 .58 .045 1" group="0" contype="0" conaffinity="0" mass="0" />
+    <geom type="box" pos="-1.5 11.85 1.49" size="0.22 0.1 0.025" rgba="1 .58 .045 1" group="0" contype="0" conaffinity="0" mass="0" />
+    <geom type="box" pos="1.5 8.5 0.72" size="0.32 3.5 0.72" rgba=".52 .63 .72 1" group="2" contype="1" conaffinity="1" mass="0" />
+    <geom type="box" pos="1.5 8.5 1.45" size="0.22 3.43 0.02" rgba=".055 .09 .14 1" group="0" contype="0" conaffinity="0" mass="0" />
+    <geom type="box" pos="1.5 5.15 1.49" size="0.22 0.1 0.025" rgba="1 .58 .045 1" group="0" contype="0" conaffinity="0" mass="0" />
+    <geom type="box" pos="1.5 11.85 1.49" size="0.22 0.1 0.025" rgba="1 .58 .045 1" group="0" contype="0" conaffinity="0" mass="0" />
+    <geom type="box" pos="-3.0 4.7 0.008" size="0.032 0.21 0.008" rgba=".86 .92 .96 1" group="0" contype="0" conaffinity="0" mass="0" />
+    <geom type="box" pos="-3.0 5.5 0.008" size="0.032 0.21 0.008" rgba=".86 .92 .96 1" group="0" contype="0" conaffinity="0" mass="0" />
+    <geom type="box" pos="-3.0 6.3 0.008" size="0.032 0.21 0.008" rgba=".86 .92 .96 1" group="0" contype="0" conaffinity="0" mass="0" />
+    <geom type="box" pos="-3.0 7.1 0.008" size="0.032 0.21 0.008" rgba=".86 .92 .96 1" group="0" contype="0" conaffinity="0" mass="0" />
+    <geom type="box" pos="-3.0 7.8999999999999995 0.008" size="0.032 0.21 0.008" rgba=".86 .92 .96 1" group="0" contype="0" conaffinity="0" mass="0" />
+    <geom type="box" pos="-3.0 8.7 0.008" size="0.032 0.21 0.008" rgba=".86 .92 .96 1" group="0" contype="0" conaffinity="0" mass="0" />
+    <geom type="box" pos="-3.0 9.5 0.008" size="0.032 0.21 0.008" rgba=".86 .92 .96 1" group="0" contype="0" conaffinity="0" mass="0" />
+    <geom type="box" pos="-3.0 10.299999999999999 0.008" size="0.032 0.21 0.008" rgba=".86 .92 .96 1" group="0" contype="0" conaffinity="0" mass="0" />
+    <geom type="box" pos="-3.0 11.099999999999998 0.008" size="0.032 0.21 0.008" rgba=".86 .92 .96 1" group="0" contype="0" conaffinity="0" mass="0" />
+    <geom type="box" pos="-3.0 11.899999999999999 0.008" size="0.032 0.21 0.008" rgba=".86 .92 .96 1" group="0" contype="0" conaffinity="0" mass="0" />
+    <geom type="box" pos="0.0 4.7 0.008" size="0.032 0.21 0.008" rgba=".86 .92 .96 1" group="0" contype="0" conaffinity="0" mass="0" />
+    <geom type="box" pos="0.0 5.5 0.008" size="0.032 0.21 0.008" rgba=".86 .92 .96 1" group="0" contype="0" conaffinity="0" mass="0" />
+    <geom type="box" pos="0.0 6.3 0.008" size="0.032 0.21 0.008" rgba=".86 .92 .96 1" group="0" contype="0" conaffinity="0" mass="0" />
+    <geom type="box" pos="0.0 7.1 0.008" size="0.032 0.21 0.008" rgba=".86 .92 .96 1" group="0" contype="0" conaffinity="0" mass="0" />
+    <geom type="box" pos="0.0 7.8999999999999995 0.008" size="0.032 0.21 0.008" rgba=".86 .92 .96 1" group="0" contype="0" conaffinity="0" mass="0" />
+    <geom type="box" pos="0.0 8.7 0.008" size="0.032 0.21 0.008" rgba=".86 .92 .96 1" group="0" contype="0" conaffinity="0" mass="0" />
+    <geom type="box" pos="0.0 9.5 0.008" size="0.032 0.21 0.008" rgba=".86 .92 .96 1" group="0" contype="0" conaffinity="0" mass="0" />
+    <geom type="box" pos="0.0 10.299999999999999 0.008" size="0.032 0.21 0.008" rgba=".86 .92 .96 1" group="0" contype="0" conaffinity="0" mass="0" />
+    <geom type="box" pos="0.0 11.099999999999998 0.008" size="0.032 0.21 0.008" rgba=".86 .92 .96 1" group="0" contype="0" conaffinity="0" mass="0" />
+    <geom type="box" pos="0.0 11.899999999999999 0.008" size="0.032 0.21 0.008" rgba=".86 .92 .96 1" group="0" contype="0" conaffinity="0" mass="0" />
+    <geom type="box" pos="0.0 10.5 0.48" size="1.17 0.18 0.48" rgba=".95 .16 .095 1" group="1" contype="1" conaffinity="1" mass="0" name="barrier1" />
+    <geom type="box" pos="-0.9 10.5 0.97" size="0.105 0.18 0.014" rgba=".86 .92 .96 1" group="0" contype="0" conaffinity="0" mass="0" />
+    <geom type="box" pos="-0.3 10.5 0.97" size="0.105 0.18 0.014" rgba=".86 .92 .96 1" group="0" contype="0" conaffinity="0" mass="0" />
+    <geom type="box" pos="0.3 10.5 0.97" size="0.105 0.18 0.014" rgba=".86 .92 .96 1" group="0" contype="0" conaffinity="0" mass="0" />
+    <geom type="box" pos="0.9 10.5 0.97" size="0.105 0.18 0.014" rgba=".86 .92 .96 1" group="0" contype="0" conaffinity="0" mass="0" />
+    <geom type="box" pos="3.0 4.7 0.008" size="0.032 0.21 0.008" rgba=".86 .92 .96 1" group="0" contype="0" conaffinity="0" mass="0" />
+    <geom type="box" pos="3.0 5.5 0.008" size="0.032 0.21 0.008" rgba=".86 .92 .96 1" group="0" contype="0" conaffinity="0" mass="0" />
+    <geom type="box" pos="3.0 6.3 0.008" size="0.032 0.21 0.008" rgba=".86 .92 .96 1" group="0" contype="0" conaffinity="0" mass="0" />
+    <geom type="box" pos="3.0 7.1 0.008" size="0.032 0.21 0.008" rgba=".86 .92 .96 1" group="0" contype="0" conaffinity="0" mass="0" />
+    <geom type="box" pos="3.0 7.8999999999999995 0.008" size="0.032 0.21 0.008" rgba=".86 .92 .96 1" group="0" contype="0" conaffinity="0" mass="0" />
+    <geom type="box" pos="3.0 8.7 0.008" size="0.032 0.21 0.008" rgba=".86 .92 .96 1" group="0" contype="0" conaffinity="0" mass="0" />
+    <geom type="box" pos="3.0 9.5 0.008" size="0.032 0.21 0.008" rgba=".86 .92 .96 1" group="0" contype="0" conaffinity="0" mass="0" />
+    <geom type="box" pos="3.0 10.299999999999999 0.008" size="0.032 0.21 0.008" rgba=".86 .92 .96 1" group="0" contype="0" conaffinity="0" mass="0" />
+    <geom type="box" pos="3.0 11.099999999999998 0.008" size="0.032 0.21 0.008" rgba=".86 .92 .96 1" group="0" contype="0" conaffinity="0" mass="0" />
+    <geom type="box" pos="3.0 11.899999999999999 0.008" size="0.032 0.21 0.008" rgba=".86 .92 .96 1" group="0" contype="0" conaffinity="0" mass="0" />
+    <geom type="box" pos="3.0 10.5 0.48" size="1.17 0.18 0.48" rgba=".95 .16 .095 1" group="1" contype="1" conaffinity="1" mass="0" name="barrier2" />
+    <geom type="box" pos="2.1 10.5 0.97" size="0.105 0.18 0.014" rgba=".86 .92 .96 1" group="0" contype="0" conaffinity="0" mass="0" />
+    <geom type="box" pos="2.7 10.5 0.97" size="0.105 0.18 0.014" rgba=".86 .92 .96 1" group="0" contype="0" conaffinity="0" mass="0" />
+    <geom type="box" pos="3.3 10.5 0.97" size="0.105 0.18 0.014" rgba=".86 .92 .96 1" group="0" contype="0" conaffinity="0" mass="0" />
+    <geom type="box" pos="3.9 10.5 0.97" size="0.105 0.18 0.014" rgba=".86 .92 .96 1" group="0" contype="0" conaffinity="0" mass="0" />
+    <geom type="cylinder" pos="0 1 0.02" size="0.82 0.018" rgba="1 .58 .045 1" group="0" contype="0" conaffinity="0" mass="0" />
+    <geom type="cylinder" pos="0 1 0.042" size="0.68 0.008" rgba=".055 .09 .14 1" group="0" contype="0" conaffinity="0" mass="0" />
+    <geom type="box" pos="0 1 0.06" size="0.31 0.06 0.01" rgba="1 .58 .045 1" group="0" contype="0" conaffinity="0" mass="0" />
+    <geom type="box" pos="0 1 0.06" size="0.06 0.31 0.01" rgba="1 .58 .045 1" group="0" contype="0" conaffinity="0" mass="0" />
+    <geom type="cylinder" pos="0 15 0.02" size="0.82 0.018" rgba=".08 .86 .55 1" group="0" contype="0" conaffinity="0" mass="0" />
+    <geom type="cylinder" pos="0 15 0.042" size="0.68 0.008" rgba=".055 .09 .14 1" group="0" contype="0" conaffinity="0" mass="0" />
+    <geom type="box" pos="0 15 0.06" size="0.31 0.06 0.01" rgba=".08 .86 .55 1" group="0" contype="0" conaffinity="0" mass="0" />
+    <geom type="box" pos="0 15 0.06" size="0.06 0.31 0.01" rgba=".08 .86 .55 1" group="0" contype="0" conaffinity="0" mass="0" />
+    <body name="car" pos="0 1 0.34">
+      <inertial pos="0 0 0" mass="4" diaginertia=".3 .3 .3" />
+      <joint name="carx" type="slide" axis="1 0 0" />
+      <joint name="cary" type="slide" axis="0 1 0" />
+      <joint name="yaw" type="hinge" axis="0 0 1" />
+      <camera name="front" pos="0 .47 .18" xyaxes="1 0 0 0 .14 .99" fovy="64" />
+      <geom type="box" pos="0 0 0" size="0.34 0.46 0.15" rgba="1 .58 .045 1" group="0" contype="1" conaffinity="1" mass="0" />
+      <geom type="box" pos="0 -0.04 0.19" size="0.26 0.24 0.085" rgba=".055 .09 .14 1" group="0" contype="0" conaffinity="0" mass="0" />
+      <geom type="cylinder" pos="0 0 0.31" size="0.13 0.05" rgba=".86 .92 .96 1" group="0" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="-0.21 0.47 0.01" size="0.08 0.02 0.047" rgba=".86 .92 .96 1" group="0" contype="0" conaffinity="0" mass="0" />
+      <geom type="cylinder" pos="-0.35 -0.29 -0.1" size="0.21 0.08" rgba=".055 .09 .14 1" group="0" contype="0" conaffinity="0" mass="0" euler="0 90 0" />
+      <geom type="cylinder" pos="-0.434 -0.29 -0.1" size="0.105 0.01" rgba=".86 .92 .96 1" group="0" contype="0" conaffinity="0" mass="0" euler="0 90 0" />
+      <geom type="cylinder" pos="-0.35 0.29 -0.1" size="0.21 0.08" rgba=".055 .09 .14 1" group="0" contype="0" conaffinity="0" mass="0" euler="0 90 0" />
+      <geom type="cylinder" pos="-0.434 0.29 -0.1" size="0.105 0.01" rgba=".86 .92 .96 1" group="0" contype="0" conaffinity="0" mass="0" euler="0 90 0" />
+      <geom type="box" pos="0.21 0.47 0.01" size="0.08 0.02 0.047" rgba=".86 .92 .96 1" group="0" contype="0" conaffinity="0" mass="0" />
+      <geom type="cylinder" pos="0.35 -0.29 -0.1" size="0.21 0.08" rgba=".055 .09 .14 1" group="0" contype="0" conaffinity="0" mass="0" euler="0 90 0" />
+      <geom type="cylinder" pos="0.434 -0.29 -0.1" size="0.105 0.01" rgba=".86 .92 .96 1" group="0" contype="0" conaffinity="0" mass="0" euler="0 90 0" />
+      <geom type="cylinder" pos="0.35 0.29 -0.1" size="0.21 0.08" rgba=".055 .09 .14 1" group="0" contype="0" conaffinity="0" mass="0" euler="0 90 0" />
+      <geom type="cylinder" pos="0.434 0.29 -0.1" size="0.105 0.01" rgba=".86 .92 .96 1" group="0" contype="0" conaffinity="0" mass="0" euler="0 90 0" />
+    </body>
+    <body name="air" pos="0 1 7">
+      <inertial pos="0 0 0" mass="1" diaginertia=".3 .3 .3" />
+      <joint name="airx" type="slide" axis="1 0 0" />
+      <joint name="airy" type="slide" axis="0 1 0" />
+      <camera name="aerial" pos="0 0 -.19" fovy="76" />
+      <geom type="box" pos="0 0 0" size="0.25 0.32 0.12" rgba=".04 .62 1 1" group="0" contype="0" conaffinity="0" mass="0" />
+      <geom type="box" pos="0 0.12 0.125" size="0.14 0.12 0.02" rgba=".86 .92 .96 1" group="0" contype="0" conaffinity="0" mass="0" />
+      <geom type="capsule" fromto="0 0 0 -0.52 -0.52 0" size=".066" rgba=".055 .09 .14 1" group="0" contype="0" conaffinity="0" />
+      <geom type="cylinder" pos="-0.52 -0.52 0.06" size="0.32 0.025" rgba=".055 .09 .14 1" group="0" contype="0" conaffinity="0" mass="0" />
+      <geom type="cylinder" pos="-0.52 -0.52 0.09" size="0.25 0.015" rgba=".04 .62 1 1" group="0" contype="0" conaffinity="0" mass="0" />
+      <geom type="cylinder" pos="-0.52 -0.52 0.12" size="0.09 0.02" rgba=".86 .92 .96 1" group="0" contype="0" conaffinity="0" mass="0" />
+      <geom type="capsule" fromto="0 0 0 -0.52 0.52 0" size=".066" rgba=".055 .09 .14 1" group="0" contype="0" conaffinity="0" />
+      <geom type="cylinder" pos="-0.52 0.52 0.06" size="0.32 0.025" rgba=".055 .09 .14 1" group="0" contype="0" conaffinity="0" mass="0" />
+      <geom type="cylinder" pos="-0.52 0.52 0.09" size="0.25 0.015" rgba=".04 .62 1 1" group="0" contype="0" conaffinity="0" mass="0" />
+      <geom type="cylinder" pos="-0.52 0.52 0.12" size="0.09 0.02" rgba=".86 .92 .96 1" group="0" contype="0" conaffinity="0" mass="0" />
+      <geom type="capsule" fromto="0 0 0 0.52 -0.52 0" size=".066" rgba=".055 .09 .14 1" group="0" contype="0" conaffinity="0" />
+      <geom type="cylinder" pos="0.52 -0.52 0.06" size="0.32 0.025" rgba=".055 .09 .14 1" group="0" contype="0" conaffinity="0" mass="0" />
+      <geom type="cylinder" pos="0.52 -0.52 0.09" size="0.25 0.015" rgba=".04 .62 1 1" group="0" contype="0" conaffinity="0" mass="0" />
+      <geom type="cylinder" pos="0.52 -0.52 0.12" size="0.09 0.02" rgba=".86 .92 .96 1" group="0" contype="0" conaffinity="0" mass="0" />
+      <geom type="capsule" fromto="0 0 0 0.52 0.52 0" size=".066" rgba=".055 .09 .14 1" group="0" contype="0" conaffinity="0" />
+      <geom type="cylinder" pos="0.52 0.52 0.06" size="0.32 0.025" rgba=".055 .09 .14 1" group="0" contype="0" conaffinity="0" mass="0" />
+      <geom type="cylinder" pos="0.52 0.52 0.09" size="0.25 0.015" rgba=".04 .62 1 1" group="0" contype="0" conaffinity="0" mass="0" />
+      <geom type="cylinder" pos="0.52 0.52 0.12" size="0.09 0.02" rgba=".86 .92 .96 1" group="0" contype="0" conaffinity="0" mass="0" />
+    </body>
+  </worldbody>
+  <actuator>
+    <velocity joint="carx" kv="60" />
+    <velocity joint="cary" kv="60" />
+    <velocity joint="yaw" kv="6" />
+    <velocity joint="airx" kv="14" />
+    <velocity joint="airy" kv="14" />
+  </actuator>
+</mujoco>
